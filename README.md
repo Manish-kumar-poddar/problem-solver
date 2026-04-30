@@ -1,4 +1,4 @@
 # problem-solver
 this is my first repository
 <br/>
-author - manish
+author - manish(manish coder)
